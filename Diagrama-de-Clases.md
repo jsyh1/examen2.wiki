@@ -1,1 +1,1 @@
-<img width="1920" height="1185" alt="diagrama-clases-seguros" src="https://github.com/user-attachments/assets/a3e03675-2f54-4748-9924-ee14f84a65fc" />
+<img width="677" height="375" alt="image" src="https://github.com/user-attachments/assets/8171a7be-00be-44ea-9663-db2acb00a58f" />
